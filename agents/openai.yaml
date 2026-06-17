@@ -1,0 +1,4 @@
+interface:
+  display_name: "Firewall Block Apps"
+  short_description: "Batch-create Windows Firewall app block rules."
+  default_prompt: "Use $firewall-block-apps to block inbound and outbound network access for every .exe under a folder."
